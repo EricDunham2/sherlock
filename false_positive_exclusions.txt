@@ -1,8 +1,10 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Championat
 Chatujme.cz
 Codolio
 DeviantArt
@@ -12,8 +14,8 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
-Itch.io
 Linktree
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -34,10 +36,10 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
-threads
+xHamster
